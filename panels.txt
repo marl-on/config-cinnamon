@@ -1,0 +1,9 @@
+enabled-applets|['panel1:center:0:grouped-window-list@cinnamon.org:2', 'panel2:right:3:keyboard@cinnamon.org:3', 'panel1:right:5:systray@cinnamon.org:4', 'panel2:right:5:removable-drives@cinnamon.org:8', 'panel2:right:4:network@cinnamon.org:9', 'panel1:right:6:sessionManager@scollins:20', 'panel2:left:1:workspace-switcher@cinnamon.org:21', 'panel2:right:12:calendar@cinnamon.org:22', 'panel2:left:0:menu@cinnamon.org:24', 'panel2:right:1:tray-overflow@electricar:28', 'panel2:right:6:notifications@cinnamon.org:29', 'panel2:right:11:separator@cinnamon.org:30', 'panel2:right:10:sound150@claudiux:33', 'panel2:right:7:separator@cinnamon.org:34', 'panel2:right:8:powerman@dr.drummie:40', 'panel2:right:9:separator@cinnamon.org:42', 'panel1:right:2:separator@cinnamon.org:43', 'panel2:right:2:separator@cinnamon.org:44', 'panel2:center:1:CommandRunner@appdevsw:46']
+panels-enabled|['1:0:bottom', '2:0:top']
+panels-height|['1:36', '2:24']
+panels-autohide|['1:intel', '2:false']
+panels-show-delay|['1:0', '2:0']
+panels-hide-delay|['1:0', '2:0']
+panel-zone-icon-sizes|'[{"panelId": 1, "left": -1, "center": 32, "right": -1}, {"left": 0, "center": -1, "right": 0, "panelId": 2}]'
+panel-zone-symbolic-icon-sizes|'[{"panelId": 1, "left": 24, "center": 24, "right": 17}, {"left": 24, "center": 16, "right": 14, "panelId": 2}]'
+panel-zone-text-sizes|'[{"panelId": 1, "left": 0.0, "center": 0, "right": 0.0}, {"left": 0, "center": 0, "right": 9.0, "panelId": 2}]'
